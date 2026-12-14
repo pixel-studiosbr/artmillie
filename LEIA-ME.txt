@@ -1,0 +1,4 @@
+Yarn Quest V11 — PWA + Pixel ID
+Publique index.html, pixel-sdk.js, sw.js, manifest.webmanifest e as pastas assets, music, icons na raiz do repositório do jogo.
+No Firebase substitua somente spec e approved pelas funções fornecidas, preservando outros jogos eventualmente cadastrados. Não é necessário alterar o site para o cadastro Pixel ID. A ficha é publicada por uma conta verificada.
+Jogo offline após o cache inicial; músicas são armazenadas conforme tocadas. Login e sincronização exigem internet. Conquistas contam fases concluídas a partir desta versão; visitante e conta são separados.

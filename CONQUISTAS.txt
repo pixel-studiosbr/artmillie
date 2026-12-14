@@ -1,0 +1,25 @@
+yarn_quest_01 | bronze | Primeiros pontos — Conclua 3 fases.
+yarn_quest_02 | bronze | Cesta de novelos — Colete 50 novelos em fases concluídas.
+yarn_quest_03 | bronze | Patinhas valentes — Derrote 25 inimigos em fases concluídas.
+yarn_quest_04 | bronze | Archi em ação — Conclua 3 fases solo com Archi.
+yarn_quest_05 | bronze | Mille em ação — Conclua 3 fases solo com Mille.
+yarn_quest_06 | bronze | Dupla de costura — Conclua 3 fases cooperativas.
+yarn_quest_07 | bronze | Sem arranhões — Conclua 2 fases sem sofrer dano nem perder coração.
+yarn_quest_08 | bronze | Salto encadeado — Consiga uma sequência de 3 pisadas em uma fase concluída.
+yarn_quest_09 | bronze | Oficina veloz — Conclua uma fase em até 75 segundos.
+yarn_quest_10 | bronze | Meio caminho — Conclua a fase 5 ou superior.
+yarn_quest_11 | bronze | Cores da oficina — Derrote 10 tipos diferentes de inimigo em fases concluídas.
+yarn_quest_12 | bronze | Placar de tecido — Termine uma fase com pelo menos 10000 pontos.
+yarn_quest_13 | silver | Colecionador de lã — Colete 250 novelos em fases concluídas.
+yarn_quest_14 | silver | Caçador de retalhos — Derrote 100 inimigos em fases concluídas.
+yarn_quest_15 | silver | Archi herói — Conclua a fase 10 solo com Archi.
+yarn_quest_16 | silver | Mille heroína — Conclua a fase 10 solo com Mille.
+yarn_quest_17 | silver | Amizade de pano — Conclua a fase 10 no cooperativo.
+yarn_quest_18 | silver | Passos precisos — Conclua 8 fases sem sofrer dano nem perder coração.
+yarn_quest_19 | silver | Catálogo de criaturas — Derrote 30 tipos diferentes de inimigo em fases concluídas.
+yarn_quest_20 | silver | Depois dos créditos — Conclua a fase 15 ou superior no modo infinito.
+yarn_quest_21 | gold | Montanha de novelos — Colete 1000 novelos em fases concluídas.
+yarn_quest_22 | gold | Guardião da oficina — Derrote 400 inimigos em fases concluídas.
+yarn_quest_23 | gold | Mestre da costura — Conclua 50 fases.
+yarn_quest_24 | gold | Lenda sem fim — Conclua a fase 25 ou superior.
+yarn_quest_25 | pixel | Fio lendário — Desbloqueie as outras 24 conquistas.
