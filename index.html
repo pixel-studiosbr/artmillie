@@ -50,7 +50,7 @@ function storage(k,v){try{if(v===undefined)return JSON.parse(localStorage.getIte
 let best=Number(storage('best'))||0,mode='home',prior='home',choice=0,buttons=[],hot=-1,clock=0,T=0,shake=0,pausedTime=0,duo=false,hero=0,stage=1,score=0,baseScore=0,levelSeed=0,levelTime=0,gameTime=0,newBest=false,aliveTime=0,delay=0,chain=0,chainTimer=0,roundBonus=0,flash=0,tip='',tipT=0
 let players=[],plats=[],foes=[],balls=[],fx=[],total=0,stages=[],rng,saveGame=storage('run'),lastTap=0
 const held=new Set(),touches=new Map(),padHeld=[{},{}],walkState=[{},{}]
-const isTouch=()=>navigator.maxTouchPoints>0||matchMedia('(pointer:coarse)').matches
+const isTouch=()=>{const ua=navigator.userAgent||'';return /Android|iPhone|iPad|iPod|Windows Phone|Mobile|Tablet/i.test(ua)||(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1&&matchMedia('(pointer:coarse)').matches)}
 let touch=isTouch(),audio=null,sound=storage('sound')??true,music=storage('music')??true,volume=null
 function startAudio(){
  try{if(!audio){audio=new (window.AudioContext||window.webkitAudioContext)();volume=audio.createGain();volume.gain.value=sound?.64:0;volume.connect(audio.destination)}if(audio.state==='suspended'||audio.state==='interrupted')audio.resume().catch(()=>{})}catch{}
@@ -1278,7 +1278,7 @@ cv.addEventListener('pointermove',e=>{let b=pointer(e);cv.style.cursor=b?'pointe
 cv.addEventListener('pointerdown',e=>{
  e.preventDefault();startAudio()
  if(drape){skipCurtain();return}
- if(e.pointerType==='touch'&&!touch){touch=true;document.body.classList.toggle('touch',mode==='play')}
+ if(e.pointerType==='touch'&&!touch&&isTouch()){touch=true;document.body.classList.toggle('touch',mode==='play')}
  let b=pointer(e);if(b){if(b.id>=0)choice=b.id;b.fn();playSfx('click')}
 })
 cv.addEventListener('contextmenu',e=>e.preventDefault())
